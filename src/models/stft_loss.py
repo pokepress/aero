@@ -57,6 +57,7 @@ class SpectralConvergengeLoss(torch.nn.Module):
         self.freq_weights = None
         self.magnitude_weight_shift = magnitude_weight_shift
         self.phase_weight = phase_weight
+        self.lr_penalty = lr_penalty
 
     def forward(self, x_mag, y_mag, z_mag, x_phase, y_phase, z_phase):
         """Calculate forward propagation.
